@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://h3teu5klon1j"]
 
-[ext_resource type="Script" uid="uid://b76yu0ncjunh8" path="res://character_body_3d.gd" id="1_uhqqe"]
+[ext_resource type="Script" uid="uid://b76yu0ncjunh8" path="res://Scripts/character_body_3d.gd" id="1_3dogw"]
 
 [sub_resource type="Environment" id="Environment_cguwc"]
 
@@ -21,7 +21,7 @@ environment = SubResource("Environment_cguwc")
 
 [node name="CharacterBody3D" type="CharacterBody3D" parent="." unique_id=1524353262]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8700949, 0)
-script = ExtResource("1_uhqqe")
+script = ExtResource("1_3dogw")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="CharacterBody3D" unique_id=1914078854]
 shape = SubResource("CapsuleShape3D_7jeyf")

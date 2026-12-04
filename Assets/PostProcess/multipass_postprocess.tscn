@@ -1,9 +1,9 @@
 [gd_scene format=3 uid="uid://dbsmnhlhqd84k"]
 
-[ext_resource type="Shader" uid="uid://c72s0vmt01i1o" path="res://interlaced.gdshader" id="1_g7qwr"]
+[ext_resource type="Shader" uid="uid://c72s0vmt01i1o" path="res://Materials/Shaders/interlaced.gdshader" id="1_h4ogb"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_ia1lp"]
-shader = ExtResource("1_g7qwr")
+shader = ExtResource("1_h4ogb")
 
 [node name="MultipassPostProcess" type="Control" unique_id=1341358559]
 layout_mode = 3
