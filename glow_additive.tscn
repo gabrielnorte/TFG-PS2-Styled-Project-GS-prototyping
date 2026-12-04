@@ -1,0 +1,3 @@
+[gd_scene format=3 uid="uid://cvs4ypsjxrf7g"]
+
+[node name="GlowAdditive" type="MeshInstance3D" unique_id=739333711]

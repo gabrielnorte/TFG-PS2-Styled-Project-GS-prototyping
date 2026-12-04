@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://dbsmnhlhqd84k"]
+
+[ext_resource type="Shader" uid="uid://c72s0vmt01i1o" path="res://interlaced.gdshader" id="1_g7qwr"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ia1lp"]
+shader = ExtResource("1_g7qwr")
+
+[node name="MultipassPostProcess" type="Control" unique_id=1341358559]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TestRect" type="CanvasLayer" parent="." unique_id=519685672]
+
+[node name="ColorRect" type="ColorRect" parent="TestRect" unique_id=1568088245]
+material = SubResource("ShaderMaterial_ia1lp")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="SubViewportContainer" type="SubViewportContainer" parent="." unique_id=1643404524]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="SubViewport" type="SubViewport" parent="SubViewportContainer" unique_id=1225600326]
